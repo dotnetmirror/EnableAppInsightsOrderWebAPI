@@ -1,0 +1,21 @@
+@EnableAppInsightsOrderWebAPI_HostAddress = http://localhost:5097
+@id = 1
+
+GET {{EnableAppInsightsOrderWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+###
+
+GET {{EnableAppInsightsOrderWebAPI_HostAddress}}/
+
+###
+
+GET {{EnableAppInsightsOrderWebAPI_HostAddress}}/orders/fail
+
+###
+
+GET {{EnableAppInsightsOrderWebAPI_HostAddress}}/orders/{{id}}
+
+###
